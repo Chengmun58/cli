@@ -111,8 +111,8 @@ func TestWikiShortcutsIncludeAllCommands(t *testing.T) {
 	t.Parallel()
 
 	shortcuts := Shortcuts()
-	if len(shortcuts) != 3 {
-		t.Fatalf("len(Shortcuts()) = %d, want 3", len(shortcuts))
+	if len(shortcuts) != 4 {
+		t.Fatalf("len(Shortcuts()) = %d, want 4", len(shortcuts))
 	}
 	if shortcuts[0].Command != "+move" {
 		t.Fatalf("shortcuts[0].Command = %q, want %q", shortcuts[0].Command, "+move")
@@ -122,6 +122,9 @@ func TestWikiShortcutsIncludeAllCommands(t *testing.T) {
 	}
 	if shortcuts[2].Command != "+delete-space" {
 		t.Fatalf("shortcuts[2].Command = %q, want %q", shortcuts[2].Command, "+delete-space")
+	}
+	if shortcuts[3].Command != "+node-copy" {
+		t.Fatalf("shortcuts[3].Command = %q, want %q", shortcuts[3].Command, "+node-copy")
 	}
 }
 
