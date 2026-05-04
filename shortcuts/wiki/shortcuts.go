@@ -11,5 +11,6 @@ func Shortcuts() []common.Shortcut {
 		WikiMove,
 		WikiNodeCreate,
 		WikiDeleteSpace,
+		WikiNodeCopy,
 	}
 }
