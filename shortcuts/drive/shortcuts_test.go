@@ -27,6 +27,7 @@ func TestShortcutsIncludesExpectedCommands(t *testing.T) {
 		"+task_result",
 		"+apply-permission",
 		"+search",
+		"+shared-link-content",
 	}
 
 	if len(got) != len(want) {
